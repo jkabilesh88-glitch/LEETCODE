@@ -54,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0069-sqrtx](https://github.com/jkabilesh88-glitch/LEETCODE/tree/master/0069-sqrtx) |
 | [0209-minimum-size-subarray-sum](https://github.com/jkabilesh88-glitch/LEETCODE/tree/master/0209-minimum-size-subarray-sum) |
+| [0278-first-bad-version](https://github.com/jkabilesh88-glitch/LEETCODE/tree/master/0278-first-bad-version) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/jkabilesh88-glitch/LEETCODE/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0704-binary-search](https://github.com/jkabilesh88-glitch/LEETCODE/tree/master/0704-binary-search) |
 | [1201-ugly-number-iii](https://github.com/jkabilesh88-glitch/LEETCODE/tree/master/1201-ugly-number-iii) |
@@ -279,4 +280,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/jkabilesh88-glitch/LEETCODE/tree/master/0069-sqrtx) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/jkabilesh88-glitch/LEETCODE/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
