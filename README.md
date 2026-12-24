@@ -98,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0561-array-partition](https://github.com/jkabilesh88-glitch/LEETCODE/tree/master/0561-array-partition) |
 | [0605-can-place-flowers](https://github.com/jkabilesh88-glitch/LEETCODE/tree/master/0605-can-place-flowers) |
 | [0860-lemonade-change](https://github.com/jkabilesh88-glitch/LEETCODE/tree/master/0860-lemonade-change) |
+| [1323-maximum-69-number](https://github.com/jkabilesh88-glitch/LEETCODE/tree/master/1323-maximum-69-number) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/jkabilesh88-glitch/LEETCODE/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/jkabilesh88-glitch/LEETCODE/tree/master/3946-maximum-number-of-items-from-sale-i) |
 ## Sorting
@@ -125,6 +126,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0367-valid-perfect-square](https://github.com/jkabilesh88-glitch/LEETCODE/tree/master/0367-valid-perfect-square) |
 | [0509-fibonacci-number](https://github.com/jkabilesh88-glitch/LEETCODE/tree/master/0509-fibonacci-number) |
 | [1201-ugly-number-iii](https://github.com/jkabilesh88-glitch/LEETCODE/tree/master/1201-ugly-number-iii) |
+| [1323-maximum-69-number](https://github.com/jkabilesh88-glitch/LEETCODE/tree/master/1323-maximum-69-number) |
 | [1518-water-bottles](https://github.com/jkabilesh88-glitch/LEETCODE/tree/master/1518-water-bottles) |
 | [1688-count-of-matches-in-tournament](https://github.com/jkabilesh88-glitch/LEETCODE/tree/master/1688-count-of-matches-in-tournament) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/jkabilesh88-glitch/LEETCODE/tree/master/3345-smallest-divisible-digit-product-i) |
