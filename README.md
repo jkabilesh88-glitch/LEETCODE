@@ -126,6 +126,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0367-valid-perfect-square](https://github.com/jkabilesh88-glitch/LEETCODE/tree/master/0367-valid-perfect-square) |
 | [0509-fibonacci-number](https://github.com/jkabilesh88-glitch/LEETCODE/tree/master/0509-fibonacci-number) |
 | [1201-ugly-number-iii](https://github.com/jkabilesh88-glitch/LEETCODE/tree/master/1201-ugly-number-iii) |
+| [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/jkabilesh88-glitch/LEETCODE/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1323-maximum-69-number](https://github.com/jkabilesh88-glitch/LEETCODE/tree/master/1323-maximum-69-number) |
 | [1518-water-bottles](https://github.com/jkabilesh88-glitch/LEETCODE/tree/master/1518-water-bottles) |
 | [1688-count-of-matches-in-tournament](https://github.com/jkabilesh88-glitch/LEETCODE/tree/master/1688-count-of-matches-in-tournament) |
