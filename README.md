@@ -85,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0242-valid-anagram](https://github.com/jkabilesh88-glitch/LEETCODE/tree/master/0242-valid-anagram) |
 | [0345-reverse-vowels-of-a-string](https://github.com/jkabilesh88-glitch/LEETCODE/tree/master/0345-reverse-vowels-of-a-string) |
+| [0392-is-subsequence](https://github.com/jkabilesh88-glitch/LEETCODE/tree/master/0392-is-subsequence) |
 | [0821-shortest-distance-to-a-character](https://github.com/jkabilesh88-glitch/LEETCODE/tree/master/0821-shortest-distance-to-a-character) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/jkabilesh88-glitch/LEETCODE/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1143-longest-common-subsequence](https://github.com/jkabilesh88-glitch/LEETCODE/tree/master/1143-longest-common-subsequence) |
@@ -163,6 +164,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0213-house-robber-ii](https://github.com/jkabilesh88-glitch/LEETCODE/tree/master/0213-house-robber-ii) |
 | [0322-coin-change](https://github.com/jkabilesh88-glitch/LEETCODE/tree/master/0322-coin-change) |
 | [0337-house-robber-iii](https://github.com/jkabilesh88-glitch/LEETCODE/tree/master/0337-house-robber-iii) |
+| [0392-is-subsequence](https://github.com/jkabilesh88-glitch/LEETCODE/tree/master/0392-is-subsequence) |
 | [0509-fibonacci-number](https://github.com/jkabilesh88-glitch/LEETCODE/tree/master/0509-fibonacci-number) |
 | [1035-uncrossed-lines](https://github.com/jkabilesh88-glitch/LEETCODE/tree/master/1035-uncrossed-lines) |
 | [1143-longest-common-subsequence](https://github.com/jkabilesh88-glitch/LEETCODE/tree/master/1143-longest-common-subsequence) |
@@ -222,6 +224,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/jkabilesh88-glitch/LEETCODE/tree/master/0011-container-with-most-water) |
 | [0345-reverse-vowels-of-a-string](https://github.com/jkabilesh88-glitch/LEETCODE/tree/master/0345-reverse-vowels-of-a-string) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/jkabilesh88-glitch/LEETCODE/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0392-is-subsequence](https://github.com/jkabilesh88-glitch/LEETCODE/tree/master/0392-is-subsequence) |
 | [0455-assign-cookies](https://github.com/jkabilesh88-glitch/LEETCODE/tree/master/0455-assign-cookies) |
 | [0821-shortest-distance-to-a-character](https://github.com/jkabilesh88-glitch/LEETCODE/tree/master/0821-shortest-distance-to-a-character) |
 | [1768-merge-strings-alternately](https://github.com/jkabilesh88-glitch/LEETCODE/tree/master/1768-merge-strings-alternately) |
