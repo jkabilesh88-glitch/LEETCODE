@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0643-maximum-average-subarray-i](https://github.com/jkabilesh88-glitch/LEETCODE/tree/master/0643-maximum-average-subarray-i) |
 | [0704-binary-search](https://github.com/jkabilesh88-glitch/LEETCODE/tree/master/0704-binary-search) |
 | [0705-design-hashset](https://github.com/jkabilesh88-glitch/LEETCODE/tree/master/0705-design-hashset) |
+| [0792-number-of-matching-subsequences](https://github.com/jkabilesh88-glitch/LEETCODE/tree/master/0792-number-of-matching-subsequences) |
 | [0821-shortest-distance-to-a-character](https://github.com/jkabilesh88-glitch/LEETCODE/tree/master/0821-shortest-distance-to-a-character) |
 | [0860-lemonade-change](https://github.com/jkabilesh88-glitch/LEETCODE/tree/master/0860-lemonade-change) |
 | [1035-uncrossed-lines](https://github.com/jkabilesh88-glitch/LEETCODE/tree/master/1035-uncrossed-lines) |
@@ -60,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0350-intersection-of-two-arrays-ii](https://github.com/jkabilesh88-glitch/LEETCODE/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0367-valid-perfect-square](https://github.com/jkabilesh88-glitch/LEETCODE/tree/master/0367-valid-perfect-square) |
 | [0704-binary-search](https://github.com/jkabilesh88-glitch/LEETCODE/tree/master/0704-binary-search) |
+| [0792-number-of-matching-subsequences](https://github.com/jkabilesh88-glitch/LEETCODE/tree/master/0792-number-of-matching-subsequences) |
 | [1201-ugly-number-iii](https://github.com/jkabilesh88-glitch/LEETCODE/tree/master/1201-ugly-number-iii) |
 ## Prefix Sum
 |  |
@@ -77,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/jkabilesh88-glitch/LEETCODE/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0575-distribute-candies](https://github.com/jkabilesh88-glitch/LEETCODE/tree/master/0575-distribute-candies) |
 | [0705-design-hashset](https://github.com/jkabilesh88-glitch/LEETCODE/tree/master/0705-design-hashset) |
+| [0792-number-of-matching-subsequences](https://github.com/jkabilesh88-glitch/LEETCODE/tree/master/0792-number-of-matching-subsequences) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/jkabilesh88-glitch/LEETCODE/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3731-find-missing-elements](https://github.com/jkabilesh88-glitch/LEETCODE/tree/master/3731-find-missing-elements) |
 | [3842-toggle-light-bulbs](https://github.com/jkabilesh88-glitch/LEETCODE/tree/master/3842-toggle-light-bulbs) |
@@ -86,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/jkabilesh88-glitch/LEETCODE/tree/master/0242-valid-anagram) |
 | [0345-reverse-vowels-of-a-string](https://github.com/jkabilesh88-glitch/LEETCODE/tree/master/0345-reverse-vowels-of-a-string) |
 | [0392-is-subsequence](https://github.com/jkabilesh88-glitch/LEETCODE/tree/master/0392-is-subsequence) |
+| [0792-number-of-matching-subsequences](https://github.com/jkabilesh88-glitch/LEETCODE/tree/master/0792-number-of-matching-subsequences) |
 | [0821-shortest-distance-to-a-character](https://github.com/jkabilesh88-glitch/LEETCODE/tree/master/0821-shortest-distance-to-a-character) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/jkabilesh88-glitch/LEETCODE/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1143-longest-common-subsequence](https://github.com/jkabilesh88-glitch/LEETCODE/tree/master/1143-longest-common-subsequence) |
@@ -116,6 +120,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0414-third-maximum-number](https://github.com/jkabilesh88-glitch/LEETCODE/tree/master/0414-third-maximum-number) |
 | [0455-assign-cookies](https://github.com/jkabilesh88-glitch/LEETCODE/tree/master/0455-assign-cookies) |
 | [0561-array-partition](https://github.com/jkabilesh88-glitch/LEETCODE/tree/master/0561-array-partition) |
+| [0792-number-of-matching-subsequences](https://github.com/jkabilesh88-glitch/LEETCODE/tree/master/0792-number-of-matching-subsequences) |
 | [1913-maximum-product-difference-between-two-pairs](https://github.com/jkabilesh88-glitch/LEETCODE/tree/master/1913-maximum-product-difference-between-two-pairs) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/jkabilesh88-glitch/LEETCODE/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3731-find-missing-elements](https://github.com/jkabilesh88-glitch/LEETCODE/tree/master/3731-find-missing-elements) |
@@ -166,6 +171,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0337-house-robber-iii](https://github.com/jkabilesh88-glitch/LEETCODE/tree/master/0337-house-robber-iii) |
 | [0392-is-subsequence](https://github.com/jkabilesh88-glitch/LEETCODE/tree/master/0392-is-subsequence) |
 | [0509-fibonacci-number](https://github.com/jkabilesh88-glitch/LEETCODE/tree/master/0509-fibonacci-number) |
+| [0792-number-of-matching-subsequences](https://github.com/jkabilesh88-glitch/LEETCODE/tree/master/0792-number-of-matching-subsequences) |
 | [1035-uncrossed-lines](https://github.com/jkabilesh88-glitch/LEETCODE/tree/master/1035-uncrossed-lines) |
 | [1143-longest-common-subsequence](https://github.com/jkabilesh88-glitch/LEETCODE/tree/master/1143-longest-common-subsequence) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/jkabilesh88-glitch/LEETCODE/tree/master/3946-maximum-number-of-items-from-sale-i) |
@@ -337,4 +343,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/jkabilesh88-glitch/LEETCODE/tree/master/0292-nim-game) |
+## Trie
+|  |
+| ------- |
+| [0792-number-of-matching-subsequences](https://github.com/jkabilesh88-glitch/LEETCODE/tree/master/0792-number-of-matching-subsequences) |
 <!---LeetCode Topics End-->
